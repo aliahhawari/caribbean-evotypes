@@ -64,3 +64,11 @@
   .sd-related-grid { grid-template-columns: 1fr; gap: 22px; }
   .sd-related-text h3 { font-size: 1.375rem; }
 }
+
+/* Image protection */
+img {
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+}
