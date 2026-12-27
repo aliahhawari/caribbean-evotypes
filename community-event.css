@@ -1,0 +1,43 @@
+/* Page-specific styles. Main navigation and footer inherit style.css. */
+.ce-page,.ce-hero,.ce-cta,.ce-lightbox { --ce-green:#06452f; --ce-gold:#f2c344; }
+.ce-hero {display:grid;grid-template-columns: 1fr 1fr;background:#080808;color:#fff;border-bottom:7px solid #06452f;}
+.ce-hero-text {padding:clamp(30px,5vw,80px);align-self:center;}
+.ce-hero h1 {color:white;font-size:clamp(2.1rem,4vw,3.8rem);line-height:1.08;margin:18px 0;}
+.ce-hero img {width:100%;height:100%;min-height:340px;object-fit:cover;display:block;}
+.ce-hero .ce-kicker {color:var(--ce-gold);}
+.ce-subtitle {font-size:1.15rem;color:#fff;}
+.ce-date {color:#f2c344;line-height:1.6;}
+.ce-page {max-width:1200px;margin:auto;padding:24px clamp(18px,4vw,48px) 48px;}
+.ce-page h2 {font-size:clamp(1.65rem,2.6vw,2.35rem);color:var(--ce-green);line-height:1.2;margin:10px 0 20px;}
+.ce-page h2::after {content:'';display:block;width:55px;height:4px;background:var(--ce-gold);margin-top:14px;}
+.ce-page p {line-height:1.75;margin:0 0 14px;}
+.ce-kicker {font-size:.78rem;letter-spacing:.12em;font-weight:700;color:var(--ce-green);}
+.ce-back,.ce-radio a {color:var(--ce-green);font-weight:700;text-decoration:none;display:inline-block;margin:12px 0;}
+.ce-back:hover,.ce-radio a:hover {text-decoration:underline;}
+.ce-intro {display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:center;padding:30px 0 45px;}
+.ce-stats {display:grid;grid-template-columns:1fr 1fr;background:#f5f6f2;padding:24px;gap:20px;}
+.ce-stats div {border-left:3px solid var(--ce-gold);padding-left:14px;}
+.ce-stats strong,.ce-stats span {display:block;}
+.ce-stats strong {color:var(--ce-green);font-size:clamp(1.5rem,2.7vw,2.5rem);line-height:1.2;margin-bottom:8px;}
+.ce-story,.ce-radio {display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,50px);align-items:center;margin:0 0 44px;}
+.ce-story img,.ce-radio img {width:100%;aspect-ratio: 4/3;object-fit:cover;display:block;}
+.ce-reverse img {grid-column:2;grid-row:1;}.ce-reverse div {grid-column:1;grid-row:1;}
+.ce-gallery-section {background:#f5f6f2;padding:clamp(18px,3vw,36px);margin:44px 0;}
+.ce-gallery {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0;}
+.ce-gallery button {padding:0;border:0;background:transparent;cursor:zoom-in;overflow:hidden;}
+.ce-gallery img {display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .2s;}
+.ce-gallery button:hover img {transform:scale(1.04);}
+.ce-button {display:inline-block;background:var(--ce-gold);color:#111;border:0;border-radius:25px;padding:12px 24px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;}
+.ce-more {background:transparent;border:1px solid var(--ce-green);color:var(--ce-green);}
+.ce-more[hidden] {display:none;}
+.ce-thanks {border-left:4px solid var(--ce-gold);background:#f5f6f2;padding:24px;margin:30px 0;}
+.ce-cta {background:var(--ce-green);color:#fff;padding:36px max(5vw,20px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;}
+.ce-cta h2 {color:white;margin:0;font-size:clamp(1.6rem,3vw,2.5rem);}
+.ce-lightbox {background:#111;color:#fff;border:0;padding:18px;max-width:92vw;max-height:92vh;}
+.ce-lightbox::backdrop {background:rgba(0,0,0,.88);}
+.ce-lightbox img {display:block;max-width:85vw;max-height:72vh;object-fit:contain;margin:auto;}
+.ce-lightbox p {text-align:center;margin:12px 0 0;}
+.ce-lightbox button {display:block;margin:0 0 10px auto;background:transparent;color:#fff;border:1px solid #fff;border-radius:50%;font-size:26px;width:40px;height:40px;cursor:pointer;}
+.ce-page button:focus-visible,.ce-page a:focus-visible,.ce-lightbox button:focus-visible {outline:3px solid #b68000;outline-offset:3px;}
+@media(max-width:760px){.ce-hero,.ce-intro,.ce-story,.ce-radio{grid-template-columns:1fr;}.ce-hero img{min-height:0;aspect-ratio:16/10;}.ce-reverse img,.ce-reverse div{grid-column:auto;grid-row:auto;}.ce-gallery{grid-template-columns:repeat(2,minmax(0,1fr));}.ce-story img,.ce-radio img{aspect-ratio:16/10;}}
+@media(prefers-reduced-motion:reduce){.ce-gallery img{transition:none;}}
